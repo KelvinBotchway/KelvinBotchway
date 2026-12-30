@@ -21,8 +21,31 @@ I'm a SOC Analyst at **CyberHawk Limited**, where I've monitored, investigated a
 - **Automated offense tracking** with scripts and dashboards that reduced analyst workload and sped up response.
 - **Tuned QRadar detection dashboards** so real threats surface faster.
 - **Deployed and maintained ESET endpoint protection** across client environments.
-- **Ran vulnerability assessments and security audits**, and worked with system administrators on firewall rules and access control.
+- **Ran vulnerability assessments and security audits**, checking compliance with internal policy and regulatory standards.
 - **Presented a project at IEEE ICAST 2024**, the International Conference on Adaptive Science and Technology.
+
+## Experience
+
+| Role | Where | When |
+|:--|:--|:--|
+| **SOC Analyst** | CyberHawk Limited | Nov 2023 to present |
+| **Intern SOC Analyst** | MON Associates (remote) | Aug to Dec 2022 |
+| **Front End Developer** | XLAB Foundation (remote) | Jul to Dec 2021 |
+| **Intern Front End Developer** | Scynett GH | Aug to Dec 2020 |
+
+<details>
+<summary><b>What I did in each role</b></summary>
+<br>
+
+**CyberHawk Limited:** QRadar monitoring, incident response, forensic analysis, vulnerability assessments, security audits and endpoint protection.
+
+**MON Associates:** Triaged and escalated alerts in Graylog Open, gathered evidence and IOCs, drafted incident reports, and helped improve detection rules. Worked with system administrators on endpoint policies, firewall rules and access control.
+
+**XLAB Foundation:** Built a responsive apartment booking site with HTML, CSS, JavaScript and React in an Agile team.
+
+**Scynett GH:** Helped build a hospital management website with HTML, CSS and React, and gathered user requirements in client meetings.
+
+</details>
 
 ## Things I've built
 
@@ -37,31 +60,26 @@ I'm a SOC Analyst at **CyberHawk Limited**, where I've monitored, investigated a
 
 | Area | Tools |
 |:--|:--|
-| **Detect and respond** | ![IBM QRadar](https://img.shields.io/badge/IBM%20QRadar-13303c?style=flat-square) ![Graylog](https://img.shields.io/badge/Graylog-13303c?style=flat-square&logo=graylog&logoColor=white) ![ESET](https://img.shields.io/badge/ESET-13303c?style=flat-square&logo=eset&logoColor=white) ![MITRE ATT&CK](https://img.shields.io/badge/MITRE%20ATT%26CK-13303c?style=flat-square) ![Wireshark](https://img.shields.io/badge/Wireshark-13303c?style=flat-square&logo=wireshark&logoColor=white) |
-| **Script and query** | ![Python](https://img.shields.io/badge/Python-13303c?style=flat-square&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-13303c?style=flat-square) |
+| **Detect and respond** | ![IBM QRadar](https://img.shields.io/badge/IBM%20QRadar-13303c?style=flat-square) ![Graylog](https://img.shields.io/badge/Graylog-13303c?style=flat-square&logo=graylog&logoColor=white) ![ESET](https://img.shields.io/badge/ESET-13303c?style=flat-square) ![Cisco ISE](https://img.shields.io/badge/Cisco%20ISE-13303c?style=flat-square&logo=cisco&logoColor=white) ![Netskope](https://img.shields.io/badge/Netskope-13303c?style=flat-square) ![MITRE ATT&CK](https://img.shields.io/badge/MITRE%20ATT%26CK-13303c?style=flat-square) ![Wireshark](https://img.shields.io/badge/Wireshark-13303c?style=flat-square&logo=wireshark&logoColor=white) |
+| **Script and query** | ![Python](https://img.shields.io/badge/Python-13303c?style=flat-square&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-13303c?style=flat-square) ![Lua](https://img.shields.io/badge/Lua-13303c?style=flat-square&logo=lua&logoColor=white) |
+| **Defend** | ![Firewalls](https://img.shields.io/badge/Firewalls-13303c?style=flat-square) ![IDS/IPS](https://img.shields.io/badge/IDS/IPS-13303c?style=flat-square) ![WAF](https://img.shields.io/badge/WAF-13303c?style=flat-square) ![OWASP Top 10](https://img.shields.io/badge/OWASP%20Top%2010-13303c?style=flat-square&logo=owasp&logoColor=white) |
 | **Systems** | ![Kali Linux](https://img.shields.io/badge/Kali%20Linux-13303c?style=flat-square&logo=kalilinux&logoColor=white) ![Ubuntu](https://img.shields.io/badge/Ubuntu-13303c?style=flat-square&logo=ubuntu&logoColor=white) ![Red Hat](https://img.shields.io/badge/Red%20Hat-13303c?style=flat-square&logo=redhat&logoColor=white) ![Git](https://img.shields.io/badge/Git-13303c?style=flat-square&logo=git&logoColor=white) |
 | **Web** | ![JavaScript](https://img.shields.io/badge/JavaScript-13303c?style=flat-square&logo=javascript&logoColor=white) ![React](https://img.shields.io/badge/React-13303c?style=flat-square&logo=react&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-13303c?style=flat-square&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS-13303c?style=flat-square&logo=css&logoColor=white) ![Bootstrap](https://img.shields.io/badge/Bootstrap-13303c?style=flat-square&logo=bootstrap&logoColor=white) |
 
 ## Certifications and education
 
-| Credential | Issuer |
+| Credential | From |
 |:--|:--|
 | **CySA+** | CompTIA |
 | **Security+** | CompTIA |
 | **Google Cybersecurity Certificate** | Google |
-| **BSc Computer Engineering** | University of Ghana |
+| **BSc Computer Engineering** | University of Ghana, 2019 to 2023 |
 
-<details>
-<summary><b>Experience</b></summary>
-<br>
+## Giving back
 
-**SOC Analyst, CyberHawk Limited** (November 2023 to present)
-QRadar monitoring, incident response, forensic analysis, vulnerability assessments, security audits and endpoint protection.
-
-**Intern SOC Analyst, MON Associates**
-Alert triage in Graylog Open, evidence and IOC gathering, incident reports, and threat intelligence work that improved detection rules and reduced false positives.
-
-</details>
+- **Mentored junior course mates** on project workflows, database integration and debugging.
+- **Helped run local ICT workshops**, introducing high school students to programming and mobile app development.
+- **Led a three-person team** building an Android project, with weekly sprint reviews.
 
 ---
 
