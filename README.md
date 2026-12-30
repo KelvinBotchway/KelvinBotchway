@@ -1,107 +1,68 @@
-<div align="center">
-<img src="https://rishavanand.github.io/static/images/greetings.gif" align="center" style="width: 50%" />
-</div>  
-  
+<p align="center">
+  <img src="./header.svg" alt="Kelvin Botchway, SOC Analyst in Accra, Ghana" width="100%" />
+</p>
 
-### <div align="center">I'm Kelvin Botchway, a software engineering intern 👨‍💻 working remotely.</div>  
-  
+<p align="center">
+  <a href="https://www.linkedin.com/in/kelvin-botchway208"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="https://instagram.com/i.kay_bee"><img src="https://img.shields.io/badge/Instagram-13303c?style=for-the-badge" alt="Instagram" /></a>
+</p>
 
-- 🔭 I’m currently working on Git and Github  
-  
+I'm a SOC Analyst at **CyberHawk Limited**, where I've monitored, investigated and responded to security incidents across client environments since November 2023. I trained as a computer engineer, so when a task gets repetitive, I script it.
 
-- 🌱 I’m currently learning ReactJs  
-  
+## How I work an incident
 
-- ❓ Ask me about anything related to HTML and CSS  
-  
+<p align="center">
+  <img src="./workflow.svg" alt="Monitor, triage, investigate, contain, recover, improve, and back to monitor" width="100%" />
+</p>
 
-- ⚡ Fun fact: I use tabs over spaces  
-  
+## What I've done
 
-<br/>  
+- **Cut phishing incidents by 15%** by running phishing simulation campaigns.
+- **Automated offense tracking** with scripts and dashboards that reduced analyst workload and sped up response.
+- **Tuned QRadar detection dashboards** so real threats surface faster.
+- **Deployed and maintained ESET endpoint protection** across client environments.
+- **Ran vulnerability assessments and security audits**, and worked with system administrators on firewall rules and access control.
+- **Presented a project at IEEE ICAST 2024**, the International Conference on Adaptive Science and Technology.
 
+## Things I've built
 
-## My Skill Set  
-<table><tr><td valign="top" width="33%">
+| Project | What it does | Built with |
+|:--|:--|:--|
+| [**GreenScreenBackground**](https://github.com/KelvinBotchway/GreenScreenBackground) | Replaces the background of a green screen image | Python |
+| [**QR-CodeGenerator-Python**](https://github.com/KelvinBotchway/QR-CodeGenerator-Python) | Generates QR codes | Python |
+| [**GPACalculator-UsingReact**](https://github.com/KelvinBotchway/GPACalculator-UsingReact) | Works out a college GPA | React |
+| [**Goaly**](https://github.com/KelvinBotchway/Goaly) | Web app for managing goals | HTML |
 
+## Toolkit
 
+| Area | Tools |
+|:--|:--|
+| **Detect and respond** | ![IBM QRadar](https://img.shields.io/badge/IBM%20QRadar-13303c?style=flat-square) ![Graylog](https://img.shields.io/badge/Graylog-13303c?style=flat-square&logo=graylog&logoColor=white) ![ESET](https://img.shields.io/badge/ESET-13303c?style=flat-square&logo=eset&logoColor=white) ![MITRE ATT&CK](https://img.shields.io/badge/MITRE%20ATT%26CK-13303c?style=flat-square) ![Wireshark](https://img.shields.io/badge/Wireshark-13303c?style=flat-square&logo=wireshark&logoColor=white) |
+| **Script and query** | ![Python](https://img.shields.io/badge/Python-13303c?style=flat-square&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-13303c?style=flat-square) |
+| **Systems** | ![Kali Linux](https://img.shields.io/badge/Kali%20Linux-13303c?style=flat-square&logo=kalilinux&logoColor=white) ![Ubuntu](https://img.shields.io/badge/Ubuntu-13303c?style=flat-square&logo=ubuntu&logoColor=white) ![Red Hat](https://img.shields.io/badge/Red%20Hat-13303c?style=flat-square&logo=redhat&logoColor=white) ![Git](https://img.shields.io/badge/Git-13303c?style=flat-square&logo=git&logoColor=white) |
+| **Web** | ![JavaScript](https://img.shields.io/badge/JavaScript-13303c?style=flat-square&logo=javascript&logoColor=white) ![React](https://img.shields.io/badge/React-13303c?style=flat-square&logo=react&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-13303c?style=flat-square&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS-13303c?style=flat-square&logo=css&logoColor=white) ![Bootstrap](https://img.shields.io/badge/Bootstrap-13303c?style=flat-square&logo=bootstrap&logoColor=white) |
 
-### Frontend  
-<div align="center">  
-<a href="https://reactjs.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/react-original-wordmark.svg" alt="React" height="50" /></a>  
-<a href="https://getbootstrap.com/docs/3.4/javascript/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/bootstrap-plain.svg" alt="Bootstrap" height="50" /></a>  
-<a href="https://www.w3schools.com/css/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/css3-original-wordmark.svg" alt="CSS3" height="50" /></a>  
-<a href="https://en.wikipedia.org/wiki/HTML5" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/html5-original-wordmark.svg" alt="HTML5" height="50" /></a>  
-<a href="https://www.javascript.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/javascript-original.svg" alt="JavaScript" height="50" /></a>  
-</div>
+## Certifications and education
 
-</td><td valign="top" width="33%">
+| Credential | Issuer |
+|:--|:--|
+| **CySA+** | CompTIA |
+| **Security+** | CompTIA |
+| **Google Cybersecurity Certificate** | Google |
+| **BSc Computer Engineering** | University of Ghana |
 
+<details>
+<summary><b>Experience</b></summary>
+<br>
 
+**SOC Analyst, CyberHawk Limited** (November 2023 to present)
+QRadar monitoring, incident response, forensic analysis, vulnerability assessments, security audits and endpoint protection.
 
-### Backend  
-<div align="center">  
-<a href="https://www.javascript.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/javascript-original.svg" alt="JavaScript" height="50" /></a>  
-<a href="https://www.python.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/python-original.svg" alt="Python" height="50" /></a>  
-<a href="https://github.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/git-scm-icon.svg" alt="Git" height="50" /></a>  
-</div>
+**Intern SOC Analyst, MON Associates**
+Alert triage in Graylog Open, evidence and IOC gathering, incident reports, and threat intelligence work that improved detection rules and reduced false positives.
 
-</td><td valign="top" width="33%">
+</details>
 
+---
 
-
-### DevOps  
-<div align="center">  
-<a href="https://github.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/git-scm-icon.svg" alt="Git" height="50" /></a>  
-<a href="https://www.apachefriends.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/xampp.png" alt="XAMPP" height="50" /></a>  
-</div>
-
-</td></tr></table>  
-
-<br/>  
-
-
-## Connect with me  
-<div align="center">
-<a href="https://instagram.com/i.kay_bee" target="_blank">
-<img src=https://img.shields.io/badge/instagram-%23000000.svg?&style=for-the-badge&logo=instagram&logoColor=white alt=instagram style="margin-bottom: 5px;" />
-</a>
-<a href="https://github.com/KelvinBotchwa" target="_blank">
-<img src=https://img.shields.io/badge/github-%2324292e.svg?&style=for-the-badge&logo=github&logoColor=white alt=github style="margin-bottom: 5px;" />
-</a>
-<a href="https://twitter.com/Taxman__" target="_blank">
-<img src=https://img.shields.io/badge/twitter-%2300acee.svg?&style=for-the-badge&logo=twitter&logoColor=white alt=twitter style="margin-bottom: 5px;" />
-</a>
-<a href="https://linkedin.com/in/Kelvin Botchway" target="_blank">
-<img src=https://img.shields.io/badge/linkedin-%231E77B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white alt=linkedin style="margin-bottom: 5px;" />
-</a>
-<a href="https://www.facebook.com/Kelvin Botchway" target="_blank">
-<img src=https://img.shields.io/badge/facebook-%232E87FB.svg?&style=for-the-badge&logo=facebook&logoColor=white alt=facebook style="margin-bottom: 5px;" />
-</a>  
-</div>  
-  
-
-<br/>  
-
-
-  
-
-<br/>  
-
-  
-
-<br/>  
-
-  
-
-<br/>  
-
-
-<br />
-
-----
-
-<!---
-KelvinBotchway/KelvinBotchway is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+<p align="center">Still firmly on team tabs over spaces.</p>
